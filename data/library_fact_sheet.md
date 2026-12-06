@@ -1,0 +1,16 @@
+MOPANE HIGH SCHOOL LIBRARY - FACT SHEET (fictional school)
+- Opening hours: Monday to Friday 07:30 to 17:00; Saturday 08:00 to 12:00; closed on Sundays and public holidays.
+- Borrowing: Forms 1 to 4 may borrow up to 3 books for 7 days. Forms 5 and 6 may borrow up to 5 books for 14 days.
+- Renewals: a book may be renewed once, if nobody has reserved it.
+- Overdue books: there are no money fines. Borrowing is paused for one day for every day a book is late.
+- Lost books: replace the same title or pay the replacement cost.
+- Reference books (encyclopaedias, dictionaries and past exam papers) cannot be taken out of the library.
+- Past exam papers: ZIMSEC O-level and A-level past papers from 2015 to 2025 are in the reference section.
+- Computers: 8 computers, booked at the front desk in 45-minute slots.
+- Printing: every student gets 10 free pages per week; extra pages cost 10 cents each.
+- Study spaces: the upstairs area is a quiet zone. The group study room holds up to 6 people and can be booked up to 2 days ahead.
+- Holidays: during school holidays students may borrow up to 4 books for the whole holiday.
+- Food is not allowed. Water in a closed bottle is allowed.
+- The Book Club meets every Thursday at 14:30 in the library.
+- Lost property is kept at the front desk for 30 days.
+- Staff: the librarian is Mrs Dube and the library assistant is Mr Ncube.
