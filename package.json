@@ -1,0 +1,13 @@
+{
+  "name": "shelf-guard-the-secret",
+  "version": "3.0.0",
+  "private": true,
+  "description": "SHELF — Mopane High School Library Chatbot (CAIMEX Stage 1)",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test_shelf.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
